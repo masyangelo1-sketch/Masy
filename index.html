@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vidin’ny entana avy any Chine</title>
+<meta name="theme-color" content="#0B6E6E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#EEF3F5;--surface:#FFFFFF;--ink:#10252F;--muted:#5A6F79;--line:#D3DEE3;--accent:#0B6E6E;--on-accent:#fff;--good:#16784A;--bad:#B3261E;--c1:#10252F;--c2:#0B6E6E;--c3:#E0A526;--c4:#8FB8C2;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1A21;--surface:#13262F;--ink:#E7F0F3;--muted:#93A9B3;--line:#25414D;--accent:#4FC3C3;--on-accent:#06242A;--good:#4FD08B;--bad:#FF8A80;--c1:#E7F0F3;--c2:#4FC3C3;--c3:#E8B94A;--c4:#4B7380;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1A21;--surface:#13262F;--ink:#E7F0F3;--muted:#93A9B3;--line:#25414D;--accent:#4FC3C3;--on-accent:#06242A;--good:#4FD08B;--bad:#FF8A80;--c1:#E7F0F3;--c2:#4FC3C3;--c3:#E8B94A;--c4:#4B7380;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 18px 56px}
+h1{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 26px;max-width:60ch}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:start}
+@media (max-width:780px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend{font-weight:600;font-size:1.05rem;padding:0;margin-bottom:10px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{display:block;font-size:.88rem;color:var(--muted)}
+input{width:100%;margin-top:4px;padding:10px 11px;font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.full{grid-column:1/-1}
+.res{position:sticky;top:12px}
+.big{font-size:clamp(2.2rem,7vw,3.2rem);font-weight:800;letter-spacing:-.02em;line-height:1}
+.lbl{font-size:.9rem;color:var(--muted)}
+.bar{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:14px 0 8px;background:var(--line)}
+.bar span{display:block;min-width:0;transition:width .25s}
+.leg{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:4px;font-size:.92rem}
+.leg li{display:flex;align-items:center;gap:8px}
+.leg i{width:11px;height:11px;border-radius:3px;flex:none}
+.leg b{margin-left:auto;font-weight:600}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.kv b{font-weight:600}
+.good{color:var(--good)}.bad{color:var(--bad)}
+button{font:inherit;font-weight:600;border:0;border-radius:9px;padding:11px 16px;background:var(--accent);color:var(--on-accent);cursor:pointer;width:100%;margin-top:12px}
+button.ghost{background:transparent;color:var(--muted);border:1px solid var(--line);width:auto;padding:5px 10px;margin:0;font-weight:400}
+.tw{overflow-x:auto;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:520px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-weight:600;color:var(--muted)}
+.empty{color:var(--muted);margin:6px 0 0}
+section.saved{margin-top:18px}
+h2{font-size:1.2rem;margin:0}
+select{width:100%;margin-top:4px;padding:10px 11px;font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+td select{margin:0;padding:5px 6px;font-size:.9rem;width:auto}
+.tot{display:flex;flex-wrap:wrap;gap:8px 28px;margin:14px 0 4px}
+.tot div{font-size:.9rem;color:var(--muted)}.tot b{display:block;font-size:1.35rem;color:var(--ink);font-weight:800}
+button.ghost.cp{color:var(--accent);border-color:var(--accent)}
+.clog{display:flex;flex-direction:column;gap:10px;max-height:420px;overflow-y:auto;margin-bottom:10px}
+.cm{max-width:90%;padding:10px 13px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.cm.u{align-self:flex-end;background:var(--ink);color:var(--bg)}
+.cm.a{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.chip{width:auto;margin:0;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:.92rem}
+.cform{display:flex;gap:8px;align-items:flex-end}
+.cform textarea{flex:1;resize:vertical;padding:10px 11px;font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.cform button{width:auto;margin:0}
+.cerr{margin:0 0 8px;padding:9px 11px;border:1px solid var(--bad);color:var(--bad);border-radius:10px;font-size:.92rem}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:8px;padding:10px 0;margin:0 0 16px;background:var(--bg);overflow-x:auto}
+.nav a{flex:none;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600;font-size:.92rem;text-decoration:none}
+.nav a:hover{border-color:var(--accent);color:var(--accent)}
+.nav a:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.card{border-radius:10px}
+.res{border-top:4px solid var(--accent)}
+.big{color:var(--accent);font-size:clamp(2.4rem,8vw,3.6rem);font-variant-numeric:tabular-nums}
+.bar{height:22px;gap:2px;background:transparent}
+.bar span{border-radius:4px}
+.kv b,td{font-variant-numeric:tabular-nums}
+#profit,#margin{font-size:1.05rem}
+tbody tr:hover td{background:var(--bg)}
+h2{font-size:1.3rem;font-weight:800;letter-spacing:-.01em}
+legend{font-weight:800;font-size:1.1rem}
+input,select,textarea{transition:border-color .15s}
+input:focus,select:focus,textarea:focus{border-color:var(--accent)}
+.sm{max-width:230px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Vidin’ny entana avy any Chine</h1>
+  <p class="sub">Ampidiro ny fividianana sy ny fandaniana rehetra mba hahafantarana ny tena vidin’ny singa iray, ary ny tombony azonao amin’ny varotra an-tserasera. Ohatra fotsiny ireo isa aseho: soloy amin’ny isanao ireo.</p>
+  <nav class="nav" aria-label="Fizarana"><a href="#kajy">Kajy</a><a href="#baiko">Baiko</a></nav>
+
+  <div class="grid" id="kajy">
+    <div class="card">
+      <fieldset>
+        <legend>Fividianana any Chine</legend>
+        <div class="row">
+          <label class="full">Anaran’ny entana<input id="name" type="text" value="Jiro LED mamerina herinaratra"></label>
+          <label>Vidiny isaky ny singa (CNY)<input id="price" inputmode="decimal" value="20"></label>
+          <label>Habetsany<input id="qty" inputmode="decimal" value="100"></label>
+          <label class="full">Tahan’ny fanakalozana: 1 CNY = … Ar (tahan’androany)<input id="rate" inputmode="decimal" value="600"></label>
+          <label>Fitaterana any Chine, rehetra (CNY)<input id="cnship" inputmode="decimal" value="100"></label>
+          <label>Komisiona an’ny mpiandraikitra (% amin’ny vidin’ny entana)<input id="agent" inputmode="decimal" value="5"></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Fahatongavana eto Madagasikara (Ar)</legend>
+        <div class="row">
+          <label>Fitaterana iraisam-pirenena, rehetra<input id="freight" inputmode="decimal" value="150000"></label>
+          <label>Doana sy hetra (% amin’ny entana + fitaterana)<input id="duty" inputmode="decimal" value="10"></label>
+          <label class="full">Fandaniana hafa, rehetra (mpanera entana, fitahirizana…)<input id="other" inputmode="decimal" value="20000"></label>
+        </div>
+      </fieldset>
+      <fieldset style="margin:0">
+        <legend>Varotra an-tserasera (Ar)</legend>
+        <div class="row">
+          <label>Vidin’ny varotra isaky ny singa<input id="sell" inputmode="decimal" value="28000"></label>
+          <label>Tombony tiana (%)<input id="target" inputmode="decimal" value="30"></label>
+          <label>Sarany amin’ny sehatra sy ny fandoavana (%)<input id="fee" inputmode="decimal" value="3"></label>
+          <label>Fanaterana + dokambarotra isaky ny baiko<input id="ship" inputmode="decimal" value="2000"></label>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="card res" aria-live="polite">
+      <div class="lbl">Tena vidin’ny singa iray</div>
+      <div class="big" id="cost">0</div>
+      <div class="bar" id="bar"></div>
+      <ul class="leg" id="leg"></ul>
+      <div class="kv"><span>Vidin’ny baiko rehetra</span><b id="total">0</b></div>
+      <div class="kv"><span>Tombony isaky ny singa amidy</span><b id="profit">0</b></div>
+      <div class="kv"><span>Tombony amin’ny vidin’ny varotra</span><b id="margin">0</b></div>
+      <div class="kv"><span>Vidiny atolotra mba hahazoana ny tombony tiana</span><b id="sug">0</b></div>
+      <button id="save" type="button">Tahiry ity entana ity</button>
+    </div>
+  </div>
+
+  <section class="saved card">
+    <h2>Entana voatahiry</h2>
+    <p class="empty" id="empty">Mbola tsy misy entana voatahiry.</p>
+    <div class="tw"><table id="tbl" hidden>
+      <thead><tr><th>Entana</th><th>Vidiny/singa</th><th>Vidin’ny varotra</th><th>Tombony</th><th>Tombony %</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </section>
+
+  <section class="saved card" id="baiko">
+    <h2>Baiko avy amin’ny Facebook sy WhatsApp</h2>
+    <p class="lbl" style="margin:4px 0 12px">Soraty ny baiko rehetra voaray amin’ny hafatra. Raha voatahiry etsy ambony ilay entana, mameno ho azy ny vidiny sy ny vidin’ny fividianana.</p>
+    <div class="row" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+      <label>Mpanjifa<input id="ocust" type="text"></label>
+      <label>Entana<input id="oprod" type="text" list="plist"></label>
+      <label>Habetsany<input id="oqty" inputmode="decimal" value="1"></label>
+      <label>Vidiny isaky ny singa<input id="oprice" inputmode="decimal"></label>
+      <label>Voaray tamin’ny<select id="osrc"><option>WhatsApp</option><option>Facebook</option></select></label>
+    </div>
+    <datalist id="plist"></datalist>
+    <button id="oadd" type="button" class="sm">Ampio ny baiko</button>
+    <div class="tot">
+      <div>Vola niditra<b id="tca">0</b></div>
+      <div>Tombony tombanana<b id="tbe">0</b></div>
+      <div>Mbola tsy voaterina<b id="tpe">0</b></div>
+    </div>
+    <p class="empty" id="oempty">Mbola tsy misy baiko.</p>
+    <div class="tw"><table id="otbl" hidden>
+      <thead><tr><th>Mpanjifa</th><th>Entana</th><th>Isa</th><th>Fitambarany</th><th>Loharano</th><th>Toetra</th><th></th></tr></thead>
+      <tbody id="orows"></tbody>
+    </table></div>
+  </section>
+
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const n=id=>parseFloat(String($(id).value).replace(",","."))||0;
+const f=v=>v.toLocaleString("fr-FR",{maximumFractionDigits:2});
+const fm=v=>f(v)+" Ar";
+const COLORS=["--c1","--c2","--c3","--c4"];
+let cur=null, list=[];
+try{list=JSON.parse(localStorage.getItem("import-produits")||"[]")}catch(e){list=[]}
+
+function calc(){
+  const q=Math.max(n("qty"),1), r=n("rate");
+  const prod=n("price")*q*r, cn=n("cnship")*r, frt=n("freight");
+  const duty=(prod+cn+frt)*n("duty")/100;
+  const fees=prod*n("agent")/100+n("other");
+  const parts=[["Entana",prod],["Fitaterana",cn+frt],["Doana sy hetra",duty],["Komisiona sy sarany",fees]];
+  const total=parts.reduce((a,p)=>a+p[1],0), cost=total/q;
+  const sp=n("sell"), ship=n("ship"), fee=sp*n("fee")/100;
+  const profit=sp-fee-ship-cost, margin=sp?profit/sp*100:0;
+  const den=1-n("fee")/100-n("target")/100;
+  const sug=den>0?(cost+ship)/den:0;
+
+  $("cost").textContent=fm(cost);
+  $("total").textContent=fm(total);
+  $("profit").textContent=fm(profit);
+  $("profit").className=profit>=0?"good":"bad";
+  $("margin").textContent=f(margin)+" %";
+  $("margin").className=profit>=0?"good":"bad";
+  $("sug").textContent=den>0?fm(sug):"—";
+  $("bar").innerHTML=parts.map((p,i)=>`<span title="${p[0]}" style="width:${total?p[1]/total*100:0}%;background:var(${COLORS[i]})"></span>`).join("");
+  $("leg").innerHTML=parts.map((p,i)=>`<li><i style="background:var(${COLORS[i]})"></i>${p[0]}<b>${fm(p[1]/q)}</b></li>`).join("");
+  cur={name:$("name").value.trim()||"Tsy misy anarana",cost,sp,profit,margin};
+}
+
+function store(){try{localStorage.setItem("import-produits",JSON.stringify(list))}catch(e){}}
+function draw(){
+  $("empty").hidden=list.length>0;
+  $("tbl").hidden=list.length===0;
+  $("rows").innerHTML=list.map((p,i)=>`<tr><td>${p.name.replace(/[<>&]/g,"")}</td><td>${fm(p.cost)}</td><td>${fm(p.sp)}</td><td class="${p.profit>=0?"good":"bad"}">${fm(p.profit)}</td><td>${f(p.margin)} %</td><td><button class="ghost" data-i="${i}" type="button">Fafana</button></td></tr>`).join("");
+}
+document.querySelectorAll("input").forEach(i=>i.addEventListener("input",calc));
+$("save").addEventListener("click",()=>{list.push({...cur});store();draw()});
+$("rows").addEventListener("click",e=>{const i=e.target.dataset.i;if(i!==undefined){list.splice(+i,1);store();draw()}});
+/* Commandes */
+const OLD=["À confirmer","Payée","Expédiée","Livrée"];
+const ST=["Hovohanina","Voaloa","Voalefa","Voaterina"];
+const esc=s=>String(s).replace(/[<>&"]/g,"");
+let ord=[];
+try{ord=JSON.parse(localStorage.getItem("import-commandes")||"[]")}catch(e){ord=[]}
+ord.forEach(o=>{const k=OLD.indexOf(o.st);if(k>=0)o.st=ST[k]});
+const baseDraw=draw;
+draw=function(){baseDraw();opts()};
+function opts(){$("plist").innerHTML=list.map(p=>`<option value="${esc(p.name)}">`).join("")}
+function ostore(){try{localStorage.setItem("import-commandes",JSON.stringify(ord))}catch(e){}}
+function odraw(){
+  $("oempty").hidden=ord.length>0;
+  $("otbl").hidden=ord.length===0;
+  $("orows").innerHTML=ord.map((o,i)=>`<tr><td>${esc(o.cust)}</td><td>${esc(o.prod)}</td><td>${f(o.qty)}</td><td>${fm(o.qty*o.price)}</td><td>${o.src}</td><td><select data-s="${i}">${ST.map(s=>`<option${s===o.st?" selected":""}>${s}</option>`).join("")}</select></td><td><button class="ghost cp" data-c="${i}" type="button">Dikao ny hafatra</button> <button class="ghost" data-d="${i}" type="button">Fafana</button></td></tr>`).join("");
+  const ca=ord.reduce((a,o)=>a+o.qty*o.price,0);
+  const be=ord.reduce((a,o)=>a+o.qty*(o.price-o.cost),0);
+  $("tca").textContent=fm(ca);
+  $("tbe").textContent=fm(be);
+  $("tpe").textContent=ord.filter(o=>o.st!=="Voaterina").length;
+}
+$("oprod").addEventListener("input",()=>{
+  const p=list.find(x=>x.name===$("oprod").value);
+  if(p)$("oprice").value=p.sp;
+});
+$("oadd").addEventListener("click",()=>{
+  const prod=$("oprod").value.trim(), cust=$("ocust").value.trim();
+  if(!prod||!cust){alert("Ampidiro ny mpanjifa sy ny entana.");return}
+  const p=list.find(x=>x.name===prod);
+  ord.unshift({cust,prod,qty:Math.max(n("oqty"),1),price:n("oprice"),cost:p?p.cost:0,src:$("osrc").value,st:ST[0]});
+  ostore();odraw();
+  $("ocust").value="";$("oprod").value="";$("oqty").value="1";$("oprice").value="";
+});
+$("orows").addEventListener("change",e=>{
+  const i=e.target.dataset.s;
+  if(i!==undefined){ord[+i].st=e.target.value;ostore();odraw()}
+});
+$("orows").addEventListener("click",e=>{
+  const d=e.target.dataset;
+  if(d.d!==undefined){ord.splice(+d.d,1);ostore();odraw()}
+  if(d.c!==undefined){
+    const o=ord[+d.c];
+    const msg=`Salama ${o.cust}, ny baikonao: ${f(o.qty)} × ${o.prod} = ${fm(o.qty*o.price)}. Toetra: ${o.st.toLowerCase()}. Misaotra tamin’ny fitokisanao!`;
+    try{navigator.clipboard.writeText(msg);e.target.textContent="Voadika"}catch(err){prompt("Dikao ity hafatra ity:",msg)}
+  }
+});
+opts();odraw();
+calc();draw();
+
+</script>
+<script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}</script>
+</body>
+</html>
